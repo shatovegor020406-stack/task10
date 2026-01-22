@@ -7,7 +7,7 @@ public class Admin {
 	private String name;
 
 	public void manageUserPermissions() {
-		// TODO - implement Administrator.manageUserPermissions
+		//  TODO - implement Administrator.manageUserPermissions
 		throw new UnsupportedOperationException();
 	}
 
